@@ -1,8 +1,10 @@
-# Super Copy
+# Super Copy (Archived)
 
 A CLI tool for deploying files from registered sources to registered destinations, with tracking, re-sync, and ghost support (remove and restore tracked files).
 
 Designed for single-user, local workflows: dotfiles, config files, Claude Code agents, or any asset you distribute across machines and projects.
+
+**NOTE:** this repository is archived. Its main purpose is now covered by [Coding Agent Deployer](https://github.com/gsscoder/coding-agent-deployer). Cloning and forking remain possible, but pull requests are not possible.
 
 ![Demo](docs/demo.gif)
 
